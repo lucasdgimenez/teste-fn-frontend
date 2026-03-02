@@ -1,0 +1,13 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "5173:80"
+    networks:
+      - teste-fn-backend_testefnbackend_network
+
+networks:
+  teste-fn-backend_testefnbackend_network:
+    external: true
